@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FileTend | Christopher Frimpong</title>
+    <meta name="theme-color" content="#000000">
+    <script>try{var t=localStorage.getItem('cf-theme');if(t)document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<nav class="nav" aria-label="Main">
+    <a class="logo" href="../index.html#top" aria-label="Christopher Frimpong, home"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true"><path d="M16 2.5 27.7 9.25v13.5L16 29.5 4.3 22.75V9.25Z"/><path d="M16 9.5 21.6 12.75v6.5L16 22.5l-5.6-3.25v-6.5Z" opacity=".55"/><path d="M16 2.5v7M27.7 22.75l-6.1-3.5M4.3 22.75l6.1-3.5" opacity=".55"/></svg></a>
+    <span class="divider"></span>
+    <a class="link keep" href="../index.html#top">Home</a>
+    <a class="link" href="../index.html#about">About</a>
+    <a class="link keep" href="../index.html#projects">Projects</a>
+    <a class="link" href="../index.html#certifications">Certifications</a>
+    <a class="link" href="../index.html#contact">Contact</a>
+    <button class="theme-toggle" type="button" aria-label="Switch to light theme"><svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg></button>
+</nav>
+<main id="main">
+<header class="page-hero">
+    <div class="wrap">
+        <a class="back" href="../index.html#projects">← Back to projects</a>
+        <p class="eyebrow">Project</p>
+        <h1>FileTend</h1>
+        <p class="lede">A web app with 43 file tools: compress, convert, edit and sign PDFs, edit Word documents, scan with a phone camera and more. Files are worked on inside the browser, and only saved if you sign in. It started as File Compressor and grew into a full product with its own domain and an Android app.</p>
+        <div class="hero-actions" style="margin-top:32px">
+            <a class="btn-glass" href="https://www.filetend.com" target="_blank" rel="noopener">Open FileTend ↗</a>
+        </div>
+    </div>
+</header>
+<div class="wrap doc">
+    <article>
+        <div class="shots" style="margin-bottom:8px">
+            <figure><img src="../images/ft-landing.jpg" alt="FileTend home page with tabs for compress, convert, sign or fill, merge or split and QR code above a file drop zone"><figcaption><strong>Home</strong>Drop a file and pick a job. One free try before an account is needed.</figcaption></figure>
+        </div>
+
+        <h2>What it does</h2>
+        <ol>
+            <li><b>Shrink.</b> Compress photos, PDFs, videos and audio, zip anything, or squeeze a file under a size limit for a form or an email.</li>
+            <li><b>PDF editor.</b> A full desktop-style workspace: fill forms, type on the page, select and restyle the PDF's own text, highlight, redact, add notes, shapes and images, with a format painter.</li>
+            <li><b>Word editor.</b> Open and save real .docx files with a Word-style ribbon: styles, tables, comments, track changes, footnotes, a table of contents, columns, text boxes and equations.</li>
+            <li><b>Sign.</b> Sign PDFs, or send a link so someone else can sign. Links expire and the signed copy comes back to your account.</li>
+            <li><b>Convert.</b> Office files to and from PDF, images between formats, HEIC to JPG, text recognition (OCR), and PDF translation with models that run on the device.</li>
+            <li><b>Scan.</b> Use the phone camera to scan paper pages. The app finds the page edges, straightens the page and cleans up the background.</li>
+            <li><b>Video and audio.</b> Trim video, turn clips into GIFs or MP3s, and compress sound files, all with ffmpeg running in the browser.</li>
+        </ol>
+
+        <h2>Security</h2>
+        <p>Every person's files and history are protected by Postgres row-level security, so the database itself refuses access to anyone else's data. On top of that:</p>
+        <ol>
+            <li><b>Two-step sign-in</b> with an authenticator app. The database refuses a session that hasn't passed the code, so a stolen password alone reaches nothing.</li>
+            <li><b>Bot protection</b> on sign-in, sign-up and password reset with Cloudflare Turnstile, and a strong password policy.</li>
+            <li><b>Hardened sharing:</b> signing links expire, uploads are size-limited and security headers are set on every page.</li>
+        </ol>
+
+        <h2>Screenshots</h2>
+        <div class="shots">
+            <figure><img src="../images/ft-pdf.jpg" alt="PDF editor workspace with a ribbon of tools, a page list, a tax form open in the middle and a properties panel" loading="lazy"><figcaption><strong>PDF editor</strong>Ribbon tools, page list, form fields and properties, like a desktop PDF editor.</figcaption></figure>
+            <figure><img src="../images/ft-word.jpg" alt="Word editor with a Review ribbon, a report on the page with a footnote, an equation and a table, and a comment in the side panel" loading="lazy"><figcaption><strong>Word editor</strong>Comments, track changes, footnotes and equations, saved as a real Word file.</figcaption></figure>
+            <figure><img src="../images/ft-tools.jpg" alt="All tools page with a search box, category filters and a list of tools" loading="lazy"><figcaption><strong>All tools</strong>43 tools with search and categories, behind a signed-in dashboard.</figcaption></figure>
+        </div>
+
+        <h2>How it's built</h2>
+        <p>The web app is React and TypeScript, built with Vite and deployed on Vercel at its own domain. Supabase provides accounts, the Postgres database, file storage and edge functions. The heavy work runs in the browser with WebAssembly and JavaScript libraries, so files don't have to be uploaded to be processed. The Android app is built in Flutter around the same site, with its own native sign-in screen.</p>
+<pre class="code"><b>src/PdfEditor.tsx</b>      # PDF workspace (pdf.js + pdf-lib)
+<b>src/word/</b>              # .docx reader, editor (TipTap) and writer
+<b>src/docDetect.ts</b>       # page detection for camera scans
+<b>supabase/*.sql</b>         # tables, row-level security, 2FA and usage rules</pre>
+    </article>
+    <aside>
+        <h3>Live at</h3>
+        <ul><li><a href="https://www.filetend.com" target="_blank" rel="noopener">www.filetend.com</a></li></ul>
+        <h3>Features</h3>
+        <ul><li>43 file tools</li><li>PDF and Word editors</li><li>E-signatures by link</li><li>Camera scanning</li><li>Google Drive and OneDrive saving</li><li>Android app</li></ul>
+        <h3>Stack</h3>
+        <ul><li>React and TypeScript</li><li>Supabase (Postgres, Auth, Storage)</li><li>Vercel</li><li>WebAssembly (ffmpeg, OCR)</li><li>Flutter</li></ul>
+        <h3>Skills shown</h3>
+        <ul><li>Full-stack web development</li><li>Database security (RLS, MFA)</li><li>Cloud deployment and DNS</li><li>Client-side file processing</li><li>Product and UX design</li></ul>
+    </aside>
+</div>
+<section class="section" id="contact">
+    <div class="wrap">
+        <p class="eyebrow">Contact</p>
+        <h2 class="section-title">Let's talk</h2>
+        <div class="contact-list">
+            <a href="mailto:christopher.frimpong1@outlook.com"><span>Email</span><b>christopher.frimpong1@outlook.com <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></b></a>
+            <a href="https://www.linkedin.com/in/Christopher.frimpong1" target="_blank" rel="noopener"><span>LinkedIn</span><b>Christopher.frimpong1 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></b></a>
+            <a href="https://github.com/Kwamefrimpongc1" target="_blank" rel="noopener"><span>GitHub</span><b>Kwamefrimpongc1 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></b></a>
+            <a href="../resume/Christopher_Frimpong_Resume1.pdf" download><span>Resume</span><b>Download PDF <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></b></a>
+        </div>
+        <footer class="footer"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true"><path d="M16 2.5 27.7 9.25v13.5L16 29.5 4.3 22.75V9.25Z"/><path d="M16 9.5 21.6 12.75v6.5L16 22.5l-5.6-3.25v-6.5Z" opacity=".55"/><path d="M16 2.5v7M27.7 22.75l-6.1-3.5M4.3 22.75l6.1-3.5" opacity=".55"/></svg><span>© 2026 Christopher Frimpong</span></footer>
+    </div>
+</section>
+</main>
+<script src="../main.js"></script>
+</body>
+</html>
